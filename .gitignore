@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# 训练产物（大文件，不入库）
+checkpoints/
+logs/
+outputs/
+
+# 数据
+*.npz
+*.npy
+data/
+
+# 可视化输出
+*.png
+*.jpg
+*.gif
+*.mp4
+
+# 虚拟环境 / IDE
+venv/
+env/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
